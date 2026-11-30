@@ -1,0 +1,5 @@
+.env
+Data/
+__pycache__/
+*.pyc
+encrypted_customer_data_1M.parquet
